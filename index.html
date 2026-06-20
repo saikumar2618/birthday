@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="sky"></div>
+
+<div id="stars"></div>
+
+<div id="moon"></div>
+
+<div class="hero">
+
+<h3>A Magical Birthday Experience ✨</h3>
+
+<h1>Happy Birthday</h1>
+
+<h2 id="name"></h2>
+
+<p>
+
+Every star has a story.
+
+Today...
+
+let's relive ours.
+
+</p>
+
+<button id="startBtn">
+
+Begin The Journey ❤️
+
+</button>
+
+</div>
+
+<audio id="music" loop>
+
+<source src="music/birthday.mp3">
+
+</audio>
+<audio id="secretMusic">
+
+    <source src="music/secret.mp3">
+
+</audio>
+
+<!-- Cinematic Intro -->
+
+<div id="intro">
+
+    <div id="introBox">
+
+        <h1 id="introTitle"></h1>
+
+        <p id="introText"></p>
+
+    </div>
+
+</div>
+
+<div id="clouds"></div>
+
+<div id="shootingStars"></div>
+
+<div id="sparkContainer"></div>
+
+
+<!-- ========================= -->
+<!-- BALLOON GAME -->
+<!-- ========================= -->
+
+<div id="balloonScene">
+
+    <div id="progress">
+        Memories Unlocked :
+        <span id="score">0</span>/10 ❤️
+		<p>Pop the balloons to unlock memories !!</p>
+    </div>
+
+    <div id="balloonArea"></div>
+
+</div>
+
+
+<!-- MEMORY CARD -->
+
+<div id="memoryPopup">
+
+    <div class="memoryCard">
+
+        <img id="memoryImage">
+
+        <h2 id="memoryTitle"></h2>
+
+        <p id="memoryMessage"></p>
+
+        <button id="nextBtn">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- MEMORY GALLERY -->
+<!-- ========================= -->
+
+<section id="galleryScene">
+
+<h1>Beautiful Memories ❤️</h1>
+
+<div id="galleryGrid"></div>
+
+<button id="galleryNext">
+
+Continue 🎁
+
+</button>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- GIFT GAME -->
+<!-- ========================= -->
+
+<section id="giftScene">
+
+<h1>Choose Your Surprise 🎁</h1>
+
+<p>Only one gift hides today's surprise...</p>
+
+<div id="giftGrid">
+
+<div class="giftBox" data-id="1"></div>
+
+<div class="giftBox" data-id="2"></div>
+
+<div class="giftBox" data-id="3"></div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- LETTER SCENE -->
+<!-- ========================= -->
+
+<section id="letterScene">
+
+<div id="envelope">
+
+<div class="env-top"></div>
+
+<div class="env-body">
+<p style="margin: 40px;color: blue">Click here Dhi !!</p>
+</div>
+
+</div>
+
+<div id="letterPaper">
+
+<h1>To My Little Sister ❤️</h1>
+
+<p id="letterContent"></p>
+
+<button id="letterNext">
+
+One More Surprise 🎂
+
+</button>
+
+</div>
+
+</section>
+
+
+
+<!-- ========================= -->
+<!-- CAKE SCENE -->
+<!-- ========================= -->
+
+<section id="cakeScene">
+
+<h1>Make A Birthday Wish ✨</h1>
+
+<p>Click the button and make a wish before blowing out the candles.</p>
+
+<div id="cake">
+
+<div class="cake-layer layer-bottom"></div>
+
+<div class="cake-layer layer-middle"></div>
+
+<div class="cake-layer layer-top"></div>
+
+<div id="candles">
+
+<div class="candle"><span class="flame"></span></div>
+
+<div class="candle"><span class="flame"></span></div>
+
+<div class="candle"><span class="flame"></span></div>
+
+</div>
+
+</div>
+
+<button id="blowCandles">
+
+Blow Candles 🕯️
+
+</button>
+
+</section>
+
+<section id="surpriseScene">
+
+<h1>🎁 One Last Surprise...</h1>
+
+<h2>Ready for another surprise?</h2>
+
+<p id="funnyText">😁 Try clicking NO if you can...</p>
+
+<div class="choiceBox">
+
+<button id="yesBtn">YES ❤️</button>
+
+<button id="noBtn">NO 😜</button>
+
+</div>
+
+</section>
+
+<section id="photoReveal">
+
+    <img id="surprisePhoto" src="images/final.jpeg">
+
+</section>
+
+<!-- ========================= -->
+<!-- FINAL SCENE -->
+<!-- ========================= -->
+
+<section id="finalScene">
+
+<canvas id="fireworks"></canvas>
+
+<div id="finalContent">
+
+<h1>
+
+❤️ HAPPY BIRTHDAY ❤️
+
+</h1>
+
+<h2 id="finalName">
+
+My Little Sister
+
+</h2>
+
+<p>
+
+May every dream you have
+
+come true.
+
+May you always smile.
+
+May happiness always
+
+find you.
+
+</p>
+
+<div id="slideshow">
+
+<img id="slideImage"
+
+src="images/photo1.jpg">
+
+</div>
+
+<h3>
+
+Made with ❤️ by your Anna & Akka
+
+</h3>
+
+</div>
+
+</section>
+<script src="script.js"></script>
+
+</body>
+
+</html>
